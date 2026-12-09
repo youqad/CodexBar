@@ -27,6 +27,10 @@
 - Menu bar: optionally sort providers and selected Overview cards by their next weekly reset (#5212). Thanks @primerch!
 - Terminals: support Rex as a preferred terminal (#5213). Thanks @primerch!
 
+### Added
+
+- Mistral: `codexbar usage --provider mistral --source api` reads API and Vibe allowances with an API key on macOS and Linux, without browser cookies. Detailed billing still uses the web source.
+
 ### Fixed
 
 - Gemini: restore app usage limits after Google changed its usage query and response, keeping secondary-account and redirect handling (#5429, #5195). Thanks @lzffelix!
